@@ -1,0 +1,8 @@
+Flask
+scikit-learn
+nltk
+pandas
+numpy
+textblob
+flask-cors
+langdetect
